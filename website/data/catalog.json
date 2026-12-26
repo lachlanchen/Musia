@@ -9,6 +9,38 @@
   "defaultMedia": "gong-bai-tou-snow-we-share",
   "items": [
     {
+      "id": "snow-on-your-shoulder",
+      "kind": "song",
+      "title": "去年的雪花 · Snow on Your Shoulder",
+      "artist": "Musia",
+      "workId": "snow-on-your-shoulder",
+      "displayTitle": "去年的雪花 · Snow on Your Shoulder",
+      "edition": {
+        "status": "selected"
+      },
+      "summary": "去年撑一把红伞，只有你的肩上落了雪。今年独自走到车站，我还是把伞往左边偏了偏。",
+      "manifest": "data/songs/snow-on-your-shoulder/manifest.json",
+      "cover": "assets/covers/snow-on-your-shoulder-16x9.png",
+      "visibility": "public",
+      "releaseStage": "published",
+      "category": "music",
+      "languages": [
+        "mul",
+        "en",
+        "ja",
+        "zh-Hans"
+      ],
+      "tags": [
+        "music",
+        "Christmas",
+        "folk",
+        "Japanese",
+        "Mandarin",
+        "English",
+        "chords"
+      ]
+    },
+    {
       "id": "baby-sonomamade",
       "kind": "song",
       "title": "ベイビー、そのままで · Baby, Just as You Are",

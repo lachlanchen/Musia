@@ -1,0 +1,1338 @@
+{
+  "schema": "fun.lazying.media.text-track.v1",
+  "version": 1,
+  "mediaId": "snow-on-your-shoulder",
+  "language": {
+    "code": "ja",
+    "label": "Japanese",
+    "nativeLabel": "日本語",
+    "script": "Jpan"
+  },
+  "lines": [
+    {
+      "id": "l01",
+      "start": 24.32,
+      "end": 29.21,
+      "text": "去年のクリスマス",
+      "singableText": "去年のクリスマス",
+      "sungLanguage": "ja",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "去年",
+          "reading": "きょねん",
+          "start": 24.32,
+          "end": 25.36
+        },
+        {
+          "text": "の",
+          "start": 25.36,
+          "end": 26.83
+        },
+        {
+          "text": "クリスマス",
+          "start": 26.83,
+          "end": 29.21
+        }
+      ]
+    },
+    {
+      "id": "l02",
+      "start": 30.51,
+      "end": 33.94,
+      "text": "赤い傘にふたり",
+      "singableText": "赤い傘にふたり",
+      "sungLanguage": "ja",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "赤",
+          "reading": "あか",
+          "start": 30.51,
+          "end": 31.12
+        },
+        {
+          "text": "い",
+          "start": 31.12,
+          "end": 31.44
+        },
+        {
+          "text": "傘",
+          "reading": "かさ",
+          "start": 31.44,
+          "end": 32.05
+        },
+        {
+          "text": "に",
+          "start": 32.05,
+          "end": 32.48
+        },
+        {
+          "text": "ふたり",
+          "start": 32.48,
+          "end": 33.94
+        }
+      ]
+    },
+    {
+      "id": "l03",
+      "start": 35.92,
+      "end": 41.04,
+      "text": "雪の降る音がした",
+      "singableText": "雪の降る音がした",
+      "sungLanguage": "ja",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "雪",
+          "reading": "ゆき",
+          "start": 35.92,
+          "end": 36.55
+        },
+        {
+          "text": "の",
+          "start": 36.55,
+          "end": 36.87
+        },
+        {
+          "text": "降",
+          "reading": "ふ",
+          "start": 36.87,
+          "end": 37.28
+        },
+        {
+          "text": "る",
+          "start": 37.28,
+          "end": 38.1
+        },
+        {
+          "text": "音",
+          "reading": "おと",
+          "start": 38.1,
+          "end": 38.72
+        },
+        {
+          "text": "が",
+          "start": 38.72,
+          "end": 39.09
+        },
+        {
+          "text": "した",
+          "start": 39.09,
+          "end": 41.04
+        }
+      ]
+    },
+    {
+      "id": "l04",
+      "start": 41.94,
+      "end": 45.38,
+      "text": "あなたの肩にだけ",
+      "singableText": "あなたの肩にだけ",
+      "sungLanguage": "ja",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "あなた",
+          "start": 41.94,
+          "end": 42.77
+        },
+        {
+          "text": "の",
+          "start": 42.77,
+          "end": 43.13
+        },
+        {
+          "text": "肩",
+          "reading": "かた",
+          "start": 43.13,
+          "end": 43.93
+        },
+        {
+          "text": "に",
+          "start": 43.93,
+          "end": 44.31
+        },
+        {
+          "text": "だけ",
+          "start": 44.31,
+          "end": 45.38
+        }
+      ]
+    },
+    {
+      "id": "l05",
+      "start": 47.28,
+      "end": 50.12,
+      "text": "パン屋さんが札を返した",
+      "singableText": "パン屋さんが札を返した",
+      "sungLanguage": "en",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "パン",
+          "start": 47.28,
+          "end": 47.635
+        },
+        {
+          "text": "屋",
+          "reading": "や",
+          "start": 47.635,
+          "end": 47.99
+        },
+        {
+          "text": "さん",
+          "start": 47.99,
+          "end": 48.345
+        },
+        {
+          "text": "が",
+          "start": 48.345,
+          "end": 48.7
+        },
+        {
+          "text": "札",
+          "reading": "ふだ",
+          "start": 48.7,
+          "end": 49.055
+        },
+        {
+          "text": "を",
+          "start": 49.055,
+          "end": 49.41
+        },
+        {
+          "text": "返",
+          "reading": "かえ",
+          "start": 49.41,
+          "end": 49.765
+        },
+        {
+          "text": "した",
+          "start": 49.765,
+          "end": 50.12
+        }
+      ]
+    },
+    {
+      "id": "l06",
+      "start": 50.12,
+      "end": 53.04,
+      "text": "凍えた手を私の手に",
+      "singableText": "凍えた手を私の手に",
+      "sungLanguage": "en",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "凍",
+          "reading": "こご",
+          "start": 50.12,
+          "end": 50.485
+        },
+        {
+          "text": "えた",
+          "start": 50.485,
+          "end": 50.85
+        },
+        {
+          "text": "手",
+          "reading": "て",
+          "start": 50.85,
+          "end": 51.215
+        },
+        {
+          "text": "を",
+          "start": 51.215,
+          "end": 51.58
+        },
+        {
+          "text": "私",
+          "reading": "わたし",
+          "start": 51.58,
+          "end": 51.945
+        },
+        {
+          "text": "の",
+          "start": 51.945,
+          "end": 52.31
+        },
+        {
+          "text": "手",
+          "reading": "て",
+          "start": 52.31,
+          "end": 52.675
+        },
+        {
+          "text": "に",
+          "start": 52.675,
+          "end": 53.04
+        }
+      ]
+    },
+    {
+      "id": "l07",
+      "start": 53.04,
+      "end": 56.12,
+      "text": "ふたり終電を逃して",
+      "singableText": "ふたり終電を逃して",
+      "sungLanguage": "en",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "ふたり",
+          "start": 53.04,
+          "end": 53.656
+        },
+        {
+          "text": "終電",
+          "reading": "しゅうでん",
+          "start": 53.656,
+          "end": 54.272
+        },
+        {
+          "text": "を",
+          "start": 54.272,
+          "end": 54.888
+        },
+        {
+          "text": "逃",
+          "reading": "のが",
+          "start": 54.888,
+          "end": 55.504
+        },
+        {
+          "text": "して",
+          "start": 55.504,
+          "end": 56.12
+        }
+      ]
+    },
+    {
+      "id": "l08",
+      "start": 56.12,
+      "end": 60.24,
+      "text": "遠回りして帰った",
+      "singableText": "遠回りして帰った",
+      "sungLanguage": "en",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "遠回",
+          "reading": "とおまわ",
+          "start": 56.12,
+          "end": 57.15
+        },
+        {
+          "text": "りして",
+          "start": 57.15,
+          "end": 58.18
+        },
+        {
+          "text": "帰",
+          "reading": "かえ",
+          "start": 58.18,
+          "end": 59.21
+        },
+        {
+          "text": "った",
+          "start": 59.21,
+          "end": 60.24
+        }
+      ]
+    },
+    {
+      "id": "l09",
+      "start": 60.94,
+      "end": 63.97,
+      "text": "クリスマスに君が恋しい",
+      "singableText": "クリスマスに君が恋しい",
+      "sungLanguage": "zh-Hans",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "クリスマスに",
+          "start": 60.94,
+          "end": 61.546
+        },
+        {
+          "text": "君",
+          "reading": "きみ",
+          "start": 61.546,
+          "end": 62.152
+        },
+        {
+          "text": "が",
+          "start": 62.152,
+          "end": 62.758
+        },
+        {
+          "text": "恋",
+          "reading": "こい",
+          "start": 62.758,
+          "end": 63.364
+        },
+        {
+          "text": "しい",
+          "start": 63.364,
+          "end": 63.97
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "start": 63.97,
+      "end": 66.69,
+      "text": "鐘が何度も鳴る",
+      "singableText": "鐘が何度も鳴る",
+      "sungLanguage": "zh-Hans",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "鐘",
+          "reading": "かね",
+          "start": 63.97,
+          "end": 64.423
+        },
+        {
+          "text": "が",
+          "start": 64.423,
+          "end": 64.877
+        },
+        {
+          "text": "何度",
+          "reading": "なんど",
+          "start": 64.877,
+          "end": 65.33
+        },
+        {
+          "text": "も",
+          "start": 65.33,
+          "end": 65.783
+        },
+        {
+          "text": "鳴",
+          "reading": "な",
+          "start": 65.783,
+          "end": 66.237
+        },
+        {
+          "text": "る",
+          "start": 66.237,
+          "end": 66.69
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "start": 67.8,
+      "end": 71.57,
+      "text": "去年の雪が路地に降る",
+      "singableText": "去年の雪が路地に降る",
+      "sungLanguage": "zh-Hans",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "去年",
+          "reading": "きょねん",
+          "start": 67.8,
+          "end": 68.271
+        },
+        {
+          "text": "の",
+          "start": 68.271,
+          "end": 68.742
+        },
+        {
+          "text": "雪",
+          "reading": "ゆき",
+          "start": 68.742,
+          "end": 69.214
+        },
+        {
+          "text": "が",
+          "start": 69.214,
+          "end": 69.685
+        },
+        {
+          "text": "路地",
+          "reading": "ろじ",
+          "start": 69.685,
+          "end": 70.156
+        },
+        {
+          "text": "に",
+          "start": 70.156,
+          "end": 70.627
+        },
+        {
+          "text": "降",
+          "reading": "ふ",
+          "start": 70.627,
+          "end": 71.099
+        },
+        {
+          "text": "る",
+          "start": 71.099,
+          "end": 71.57
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "start": 72.78,
+      "end": 77.34,
+      "text": "去年の雪は君の肩に",
+      "singableText": "去年の雪は君の肩に",
+      "sungLanguage": "zh-Hans",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "去年",
+          "reading": "きょねん",
+          "start": 72.78,
+          "end": 73.35
+        },
+        {
+          "text": "の",
+          "start": 73.35,
+          "end": 73.92
+        },
+        {
+          "text": "雪",
+          "reading": "ゆき",
+          "start": 73.92,
+          "end": 74.49
+        },
+        {
+          "text": "は",
+          "start": 74.49,
+          "end": 75.06
+        },
+        {
+          "text": "君",
+          "reading": "きみ",
+          "start": 75.06,
+          "end": 75.63
+        },
+        {
+          "text": "の",
+          "start": 75.63,
+          "end": 76.2
+        },
+        {
+          "text": "肩",
+          "reading": "かた",
+          "start": 76.2,
+          "end": 76.77
+        },
+        {
+          "text": "に",
+          "start": 76.77,
+          "end": 77.34
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "start": 77.54,
+      "end": 81.33,
+      "text": "今年は心に君が浮かぶ",
+      "singableText": "今年は心に君が浮かぶ",
+      "sungLanguage": "zh-Hans",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "今年",
+          "reading": "ことし",
+          "start": 77.54,
+          "end": 78.014
+        },
+        {
+          "text": "は",
+          "start": 78.014,
+          "end": 78.488
+        },
+        {
+          "text": "心",
+          "reading": "こころ",
+          "start": 78.488,
+          "end": 78.961
+        },
+        {
+          "text": "に",
+          "start": 78.961,
+          "end": 79.435
+        },
+        {
+          "text": "君",
+          "reading": "きみ",
+          "start": 79.435,
+          "end": 79.909
+        },
+        {
+          "text": "が",
+          "start": 79.909,
+          "end": 80.382
+        },
+        {
+          "text": "浮",
+          "reading": "う",
+          "start": 80.382,
+          "end": 80.856
+        },
+        {
+          "text": "かぶ",
+          "start": 80.856,
+          "end": 81.33
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "start": 82.21,
+      "end": 85.23,
+      "text": "今年もあの駅で",
+      "singableText": "今年もあの駅で",
+      "sungLanguage": "ja",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "今年",
+          "reading": "ことし",
+          "start": 82.21,
+          "end": 82.82
+        },
+        {
+          "text": "も",
+          "start": 82.82,
+          "end": 83.17
+        },
+        {
+          "text": "あの",
+          "start": 83.17,
+          "end": 83.99
+        },
+        {
+          "text": "駅",
+          "reading": "えき",
+          "start": 83.99,
+          "end": 84.8
+        },
+        {
+          "text": "で",
+          "start": 84.8,
+          "end": 85.23
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "start": 85.23,
+      "end": 87.63,
+      "text": "赤い傘をひらく",
+      "singableText": "赤い傘をひらく",
+      "sungLanguage": "ja",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "赤",
+          "reading": "あか",
+          "start": 85.23,
+          "end": 85.82
+        },
+        {
+          "text": "い",
+          "start": 85.82,
+          "end": 86.16
+        },
+        {
+          "text": "傘",
+          "reading": "かさ",
+          "start": 86.16,
+          "end": 86.75
+        },
+        {
+          "text": "を",
+          "start": 86.75,
+          "end": 87.02
+        },
+        {
+          "text": "ひらく",
+          "start": 87.02,
+          "end": 87.63
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "start": 87.85,
+      "end": 91.54,
+      "text": "誰もいない左に",
+      "singableText": "誰もいない左に",
+      "sungLanguage": "ja",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "誰",
+          "reading": "だれ",
+          "start": 87.85,
+          "end": 88.64
+        },
+        {
+          "text": "も",
+          "start": 88.64,
+          "end": 89.04
+        },
+        {
+          "text": "いない",
+          "start": 89.04,
+          "end": 89.87
+        },
+        {
+          "text": "左",
+          "reading": "ひだり",
+          "start": 89.87,
+          "end": 90.53
+        },
+        {
+          "text": "に",
+          "start": 90.53,
+          "end": 91.54
+        }
+      ]
+    },
+    {
+      "id": "l17",
+      "start": 91.91,
+      "end": 96.78,
+      "text": "そっと傘を傾けた",
+      "singableText": "そっと傘を傾けた",
+      "sungLanguage": "ja",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "そっと",
+          "start": 91.91,
+          "end": 93.23
+        },
+        {
+          "text": "傘",
+          "reading": "かさ",
+          "start": 93.23,
+          "end": 94.12
+        },
+        {
+          "text": "を",
+          "start": 94.12,
+          "end": 95.19
+        },
+        {
+          "text": "傾",
+          "reading": "かたむ",
+          "start": 95.19,
+          "end": 95.85
+        },
+        {
+          "text": "けた",
+          "start": 95.85,
+          "end": 96.78
+        }
+      ]
+    },
+    {
+      "id": "l18",
+      "start": 96.78,
+      "end": 100.95,
+      "text": "ああ今やっとわかった",
+      "singableText": "ああ今やっとわかった",
+      "sungLanguage": "en",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "ああ",
+          "start": 96.78,
+          "end": 97.823
+        },
+        {
+          "text": "今",
+          "reading": "いま",
+          "start": 97.823,
+          "end": 98.865
+        },
+        {
+          "text": "やっと",
+          "start": 98.865,
+          "end": 99.907
+        },
+        {
+          "text": "わかった",
+          "start": 99.907,
+          "end": 100.95
+        }
+      ]
+    },
+    {
+      "id": "l19",
+      "start": 100.95,
+      "end": 103.81,
+      "text": "なぜ君だけ雪まみれだったか",
+      "singableText": "なぜ君だけ雪まみれだったか",
+      "sungLanguage": "en",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "なぜ",
+          "start": 100.95,
+          "end": 101.522
+        },
+        {
+          "text": "君",
+          "reading": "きみ",
+          "start": 101.522,
+          "end": 102.094
+        },
+        {
+          "text": "だけ",
+          "start": 102.094,
+          "end": 102.666
+        },
+        {
+          "text": "雪",
+          "reading": "ゆき",
+          "start": 102.666,
+          "end": 103.238
+        },
+        {
+          "text": "まみれだったか",
+          "start": 103.238,
+          "end": 103.81
+        }
+      ]
+    },
+    {
+      "id": "l20",
+      "start": 103.81,
+      "end": 106.56,
+      "text": "冬から私を守ってくれた",
+      "singableText": "冬から私を守ってくれた",
+      "sungLanguage": "en",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "冬",
+          "reading": "ふゆ",
+          "start": 103.81,
+          "end": 104.268
+        },
+        {
+          "text": "から",
+          "start": 104.268,
+          "end": 104.727
+        },
+        {
+          "text": "私",
+          "reading": "わたし",
+          "start": 104.727,
+          "end": 105.185
+        },
+        {
+          "text": "を",
+          "start": 105.185,
+          "end": 105.643
+        },
+        {
+          "text": "守",
+          "reading": "まも",
+          "start": 105.643,
+          "end": 106.102
+        },
+        {
+          "text": "ってくれた",
+          "start": 106.102,
+          "end": 106.56
+        }
+      ]
+    },
+    {
+      "id": "l21",
+      "start": 106.56,
+      "end": 109.92,
+      "text": "何も言わずに",
+      "singableText": "何も言わずに",
+      "sungLanguage": "en",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "何",
+          "reading": "なに",
+          "start": 106.56,
+          "end": 107.4
+        },
+        {
+          "text": "も",
+          "start": 107.4,
+          "end": 108.24
+        },
+        {
+          "text": "言",
+          "reading": "い",
+          "start": 108.24,
+          "end": 109.08
+        },
+        {
+          "text": "わずに",
+          "start": 109.08,
+          "end": 109.92
+        }
+      ]
+    },
+    {
+      "id": "l22",
+      "start": 109.92,
+      "end": 113.08,
+      "text": "クリスマスに君が恋しい",
+      "singableText": "クリスマスに君が恋しい",
+      "sungLanguage": "zh-Hans",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "クリスマスに",
+          "start": 109.92,
+          "end": 110.552
+        },
+        {
+          "text": "君",
+          "reading": "きみ",
+          "start": 110.552,
+          "end": 111.184
+        },
+        {
+          "text": "が",
+          "start": 111.184,
+          "end": 111.816
+        },
+        {
+          "text": "恋",
+          "reading": "こい",
+          "start": 111.816,
+          "end": 112.448
+        },
+        {
+          "text": "しい",
+          "start": 112.448,
+          "end": 113.08
+        }
+      ]
+    },
+    {
+      "id": "l23",
+      "start": 113.08,
+      "end": 116.65,
+      "text": "鐘が鳴り路地が雪に染まる",
+      "singableText": "鐘が鳴り路地が雪に染まる",
+      "sungLanguage": "zh-Hans",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "鐘",
+          "reading": "かね",
+          "start": 113.08,
+          "end": 113.437
+        },
+        {
+          "text": "が",
+          "start": 113.437,
+          "end": 113.794
+        },
+        {
+          "text": "鳴",
+          "reading": "な",
+          "start": 113.794,
+          "end": 114.151
+        },
+        {
+          "text": "り",
+          "start": 114.151,
+          "end": 114.508
+        },
+        {
+          "text": "路地",
+          "reading": "ろじ",
+          "start": 114.508,
+          "end": 114.865
+        },
+        {
+          "text": "が",
+          "start": 114.865,
+          "end": 115.222
+        },
+        {
+          "text": "雪",
+          "reading": "ゆき",
+          "start": 115.222,
+          "end": 115.579
+        },
+        {
+          "text": "に",
+          "start": 115.579,
+          "end": 115.936
+        },
+        {
+          "text": "染",
+          "reading": "そ",
+          "start": 115.936,
+          "end": 116.293
+        },
+        {
+          "text": "まる",
+          "start": 116.293,
+          "end": 116.65
+        }
+      ]
+    },
+    {
+      "id": "l24",
+      "start": 116.67,
+      "end": 119.62,
+      "text": "去年の雪は君の肩に",
+      "singableText": "去年の雪は君の肩に",
+      "sungLanguage": "zh-Hans",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "去年",
+          "reading": "きょねん",
+          "start": 116.67,
+          "end": 117.039
+        },
+        {
+          "text": "の",
+          "start": 117.039,
+          "end": 117.407
+        },
+        {
+          "text": "雪",
+          "reading": "ゆき",
+          "start": 117.407,
+          "end": 117.776
+        },
+        {
+          "text": "は",
+          "start": 117.776,
+          "end": 118.145
+        },
+        {
+          "text": "君",
+          "reading": "きみ",
+          "start": 118.145,
+          "end": 118.514
+        },
+        {
+          "text": "の",
+          "start": 118.514,
+          "end": 118.883
+        },
+        {
+          "text": "肩",
+          "reading": "かた",
+          "start": 118.883,
+          "end": 119.251
+        },
+        {
+          "text": "に",
+          "start": 119.251,
+          "end": 119.62
+        }
+      ]
+    },
+    {
+      "id": "l25",
+      "start": 119.62,
+      "end": 122.87,
+      "text": "今年は心に君が浮かぶ",
+      "singableText": "今年は心に君が浮かぶ",
+      "sungLanguage": "zh-Hans",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "今年",
+          "reading": "ことし",
+          "start": 119.62,
+          "end": 120.026
+        },
+        {
+          "text": "は",
+          "start": 120.026,
+          "end": 120.433
+        },
+        {
+          "text": "心",
+          "reading": "こころ",
+          "start": 120.433,
+          "end": 120.839
+        },
+        {
+          "text": "に",
+          "start": 120.839,
+          "end": 121.245
+        },
+        {
+          "text": "君",
+          "reading": "きみ",
+          "start": 121.245,
+          "end": 121.651
+        },
+        {
+          "text": "が",
+          "start": 121.651,
+          "end": 122.058
+        },
+        {
+          "text": "浮",
+          "reading": "う",
+          "start": 122.058,
+          "end": 122.464
+        },
+        {
+          "text": "かぶ",
+          "start": 122.464,
+          "end": 122.87
+        }
+      ]
+    },
+    {
+      "id": "l26",
+      "start": 125.33,
+      "end": 128.08,
+      "text": "メリークリスマス",
+      "singableText": "メリークリスマス",
+      "sungLanguage": "en",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "メリークリスマス",
+          "start": 125.33,
+          "end": 128.08
+        }
+      ]
+    },
+    {
+      "id": "l27",
+      "start": 130.23,
+      "end": 133.55,
+      "text": "今夜の鐘が聞こえる？",
+      "singableText": "今夜の鐘が聞こえる？",
+      "sungLanguage": "en",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "今夜",
+          "reading": "こんや",
+          "start": 130.23,
+          "end": 130.783
+        },
+        {
+          "text": "の",
+          "start": 130.783,
+          "end": 131.337
+        },
+        {
+          "text": "鐘",
+          "reading": "かね",
+          "start": 131.337,
+          "end": 131.89
+        },
+        {
+          "text": "が",
+          "start": 131.89,
+          "end": 132.443
+        },
+        {
+          "text": "聞",
+          "reading": "き",
+          "start": 132.443,
+          "end": 132.997
+        },
+        {
+          "text": "こえる？",
+          "start": 132.997,
+          "end": 133.55
+        }
+      ]
+    },
+    {
+      "id": "l28",
+      "start": 137.38,
+      "end": 140.32,
+      "text": "メリークリスマス",
+      "singableText": "メリークリスマス",
+      "sungLanguage": "en",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "メリークリスマス",
+          "start": 137.38,
+          "end": 140.32
+        }
+      ]
+    },
+    {
+      "id": "l29",
+      "start": 141.57,
+      "end": 144.78,
+      "text": "今夜の鐘が聞こえる？",
+      "singableText": "今夜の鐘が聞こえる？",
+      "sungLanguage": "en",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "今夜",
+          "reading": "こんや",
+          "start": 141.57,
+          "end": 142.105
+        },
+        {
+          "text": "の",
+          "start": 142.105,
+          "end": 142.64
+        },
+        {
+          "text": "鐘",
+          "reading": "かね",
+          "start": 142.64,
+          "end": 143.175
+        },
+        {
+          "text": "が",
+          "start": 143.175,
+          "end": 143.71
+        },
+        {
+          "text": "聞",
+          "reading": "き",
+          "start": 143.71,
+          "end": 144.245
+        },
+        {
+          "text": "こえる？",
+          "start": 144.245,
+          "end": 144.78
+        }
+      ]
+    },
+    {
+      "id": "l30",
+      "start": 148.06,
+      "end": 152.78,
+      "text": "去年の雪は君の肩に",
+      "singableText": "去年の雪は君の肩に",
+      "sungLanguage": "zh-Hans",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "去年",
+          "reading": "きょねん",
+          "start": 148.06,
+          "end": 148.65
+        },
+        {
+          "text": "の",
+          "start": 148.65,
+          "end": 149.24
+        },
+        {
+          "text": "雪",
+          "reading": "ゆき",
+          "start": 149.24,
+          "end": 149.83
+        },
+        {
+          "text": "は",
+          "start": 149.83,
+          "end": 150.42
+        },
+        {
+          "text": "君",
+          "reading": "きみ",
+          "start": 150.42,
+          "end": 151.01
+        },
+        {
+          "text": "の",
+          "start": 151.01,
+          "end": 151.6
+        },
+        {
+          "text": "肩",
+          "reading": "かた",
+          "start": 151.6,
+          "end": 152.19
+        },
+        {
+          "text": "に",
+          "start": 152.19,
+          "end": 152.78
+        }
+      ]
+    },
+    {
+      "id": "l31",
+      "start": 152.92,
+      "end": 156.55,
+      "text": "今年は心に君が浮かぶ",
+      "singableText": "今年は心に君が浮かぶ",
+      "sungLanguage": "zh-Hans",
+      "role": "lyric",
+      "tokens": [
+        {
+          "text": "今年",
+          "reading": "ことし",
+          "start": 152.92,
+          "end": 153.374
+        },
+        {
+          "text": "は",
+          "start": 153.374,
+          "end": 153.827
+        },
+        {
+          "text": "心",
+          "reading": "こころ",
+          "start": 153.827,
+          "end": 154.281
+        },
+        {
+          "text": "に",
+          "start": 154.281,
+          "end": 154.735
+        },
+        {
+          "text": "君",
+          "reading": "きみ",
+          "start": 154.735,
+          "end": 155.189
+        },
+        {
+          "text": "が",
+          "start": 155.189,
+          "end": 155.643
+        },
+        {
+          "text": "浮",
+          "reading": "う",
+          "start": 155.643,
+          "end": 156.096
+        },
+        {
+          "text": "かぶ",
+          "start": 156.096,
+          "end": 156.55
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "vocalSet": "mixed-vocal",
+    "correction": "Whisper large-v3 ASR on vocals and mix in three languages without VAD; compared with original lyrics, listening and silence boundaries."
+  }
+}
